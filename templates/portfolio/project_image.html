@@ -1,0 +1,14 @@
+{% load static %}
+{% if file == 'chatbot.jpeg' or file == 'handyman.jpeg' or file == 'job-agent.jpeg' or file == 'job-results.jpeg' or file == 'email-lock.png' or file == 'email-faucet.png' %}
+<div class="screenshot-crop" data-file="{{ file }}">
+  <div class="screenshot-source{% if sideways %} is-sideways{% endif %}">
+    <img loading="lazy" src="{% static 'portfolio/media/' %}{{ file }}" alt="{{ alt }}">
+  </div>
+</div>
+{% else %}
+{% if not card %}<a href="{% static 'portfolio/media/' %}{{ file }}" target="_blank" rel="noopener" aria-label="Open {{ alt }} at full size">{% endif %}
+<div class="{% if card %}flat-image{% else %}evidence-image{% endif %}">
+  <img loading="lazy" src="{% static 'portfolio/media/' %}{{ file }}" alt="{{ alt }}">
+</div>
+{% if not card %}</a>{% endif %}
+{% endif %}

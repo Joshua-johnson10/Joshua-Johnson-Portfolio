@@ -1,0 +1,229 @@
+[
+  {
+    "title": "NBLSA Service Chatbot",
+    "slug": "nblsa-service-chatbot",
+    "category": "AI & automation",
+    "summary": "A conversational guide to service opportunities for Baylor’s NBLSA Pre-Law Chapter.",
+    "problem": "Chapter members need a convenient way to find local volunteer opportunities and chapter service information that fits their schedules.",
+    "contribution": "I built and used the Chatbase chatbot for my service work with the chapter. I supplied McLennan Community College’s public Waco service calendar, the NBLSA calendar, and chapter planning documents.",
+    "challenge": "I did not encounter major technical issues. Chatbase made the setup straightforward.",
+    "lessons": "This project showed me how an accessible AI tool could support my role as service chair and help members navigate community and chapter resources.",
+    "results": "The supplied demonstration responds to a request for afternoon volunteer opportunities in Waco. It suggests options and flags event details that need confirmation.",
+    "tools": [
+      "Chatbase",
+      "Knowledge sources",
+      "Prompt design"
+    ],
+    "features": [
+      "Conversational event discovery",
+      "Community and chapter resources",
+      "Scheduling information and confirmation reminders"
+    ],
+    "order": 1,
+    "image": "chatbot.jpeg",
+    "image_sideways": true,
+    "demo_url": "https://www.chatbase.co/chatbot-iframe/6zi8NBb9JqxOqehWhLogD",
+    "featured": true
+  },
+  {
+    "title": "Ace Handyman",
+    "slug": "ace-handyman",
+    "category": "AI & automation",
+    "summary": "A multi-agent workflow that turns service requests into estimates and customer emails.",
+    "problem": "Reviewing requests, preparing quotes, proposing appointments, and drafting replies creates repetitive administrative work for a service business.",
+    "contribution": "I developed and tested a course workflow connecting intake, pricing, scheduling, and customer communication. The workflow uses Google Sheets data and sends the final response through Gmail.",
+    "challenge": "One issue involved spreadsheet dates appearing as numbers. Resolving the date format helped the workflow produce readable appointment options.",
+    "lessons": "The output of each agent needs a consistent structure so the next stage can use it. Testing the final customer email helped expose issues across the full process.",
+    "results": "Two recorded test emails show a $105 lock-replacement estimate and a $250 urgent faucet estimate. Each includes three tentative appointment options.",
+    "tools": [
+      "n8n",
+      "OpenAI",
+      "Google Sheets",
+      "Gmail",
+      "Structured output"
+    ],
+    "features": [
+      "Intake, pricing, scheduling, and communication agents",
+      "Itemized service, travel, and urgency fees",
+      "Personalized emails with tentative appointment options"
+    ],
+    "order": 2,
+    "image": "handyman.jpeg",
+    "image_sideways": true,
+    "visuals": [
+      {
+        "file": "email-lock.png",
+        "caption": "Lock replacement · $105 estimate",
+        "sideways": false
+      },
+      {
+        "file": "email-faucet.png",
+        "caption": "Urgent faucet request · $250 estimate",
+        "sideways": false
+      }
+    ],
+    "featured": true
+  },
+  {
+    "title": "Job Search Agent",
+    "slug": "job-search-agent",
+    "category": "AI & automation",
+    "summary": "A conversational agent that retrieves job listings and organizes them in Google Sheets.",
+    "problem": "Job seekers need a manageable way to collect opportunities and compare titles, employers, locations, and application links.",
+    "contribution": "I built a job-search workflow using an AI agent, an HTTP request to Adzuna, JavaScript processing, and a Google Sheets output.",
+    "challenge": "API errors interrupted retrieval. Troubleshooting included replacing the API key and configuring the JavaScript step to run once for all items.",
+    "lessons": "Connecting a model to external data requires attention to API access, response structure, and how multiple results flow through an automation.",
+    "results": "The supplied output shows two internship listings with job IDs, employer and location fields, salary fields, application links, and posting dates.",
+    "tools": [
+      "n8n AI Agent",
+      "OpenAI",
+      "Adzuna API",
+      "JavaScript",
+      "Google Sheets"
+    ],
+    "features": [
+      "Conversational input and simple memory",
+      "Structured job data",
+      "Spreadsheet output for reviewing opportunities"
+    ],
+    "order": 3,
+    "image": "job-agent.jpeg",
+    "image_sideways": true,
+    "visuals": [
+      {
+        "file": "job-results.jpeg",
+        "caption": "Job listings saved to Google Sheets",
+        "sideways": true
+      }
+    ]
+  },
+  {
+    "title": "The Bhojwaninator",
+    "slug": "bhojwaninator",
+    "category": "Creative AI",
+    "summary": "A sci-fi trailer and poster collection for AI Principles and Annihilation.",
+    "problem": "Our group needed to turn a fictional movie concept into coherent promotional media using generative AI.",
+    "contribution": "I handled the music, assembled and edited the trailer in CapCut, generated Google Veo fighting clips with full-body movement, and helped write the script. Our group used Gemini for most posters, ChatGPT to refine prompts, and additional AI features in Canva and CapCut.",
+    "challenge": "Getting the AI to match the intended scene took care. Excessive detail sometimes produced unnatural motion. Repeated back-and-forth revisions sometimes moved clips further from my original idea.",
+    "lessons": "The initial prompt matters. It needs enough detail to communicate the scene and movement, while repeated revisions and added specificity do not automatically improve the result.",
+    "results": "A 37-second trailer and three posters bring a Waco-based science-fiction comedy and apocalyptic thriller concept to life.",
+    "tools": [
+      "Google Veo",
+      "Gemini",
+      "ChatGPT",
+      "CapCut",
+      "Canva"
+    ],
+    "features": [
+      "AI-generated action sequences",
+      "Music and video assembly",
+      "Collaborative script and poster development"
+    ],
+    "order": 4,
+    "image": "poster-2.png",
+    "video": "bhojwaninator.mp4",
+    "visuals": [
+      {
+        "file": "poster-1.png",
+        "caption": "Promotional poster",
+        "sideways": false
+      },
+      {
+        "file": "poster-2.png",
+        "caption": "World and character poster",
+        "sideways": false
+      },
+      {
+        "file": "poster-3.png",
+        "caption": "Mystery poster",
+        "sideways": false
+      }
+    ],
+    "featured": true
+  },
+  {
+    "title": "Animal Classification",
+    "slug": "animal-classification",
+    "category": "Machine learning",
+    "summary": "A Python decision tree that classifies animals from 16 recorded traits.",
+    "problem": "Structured observations need consistent categories. This classroom project explores how supervised learning can assign animal groups from features such as feathers, milk production, and leg count.",
+    "contribution": "I supplied the course datasets and used AI assistance to rebuild the Python implementation and produce tested results for the portfolio.",
+    "challenge": "All 36 supplied prediction inputs match feature patterns in the training file. The rebuild evaluates a separate split of distinct patterns to avoid duplicate-pattern overlap between training and evaluation.",
+    "lessons": "How a model is evaluated affects what its accuracy means. Reviewing incorrect classifications and the size of the test set is part of interpreting the result.",
+    "results": "The decision tree classified 12 of 15 held-out patterns correctly, giving 80% accuracy. A most-frequent-class baseline scored 33.3%. The final model generated 36 predictions. This is a small, single-split evaluation.",
+    "tools": [
+      "Python",
+      "scikit-learn",
+      "pandas",
+      "Matplotlib"
+    ],
+    "features": [
+      "Seven animal classes and 16 features",
+      "Reproducible held-out evaluation",
+      "Prediction export and confusion matrix"
+    ],
+    "order": 5,
+    "image": "accuracy_comparison.png",
+    "download": "Animal_Classification_Complete.zip",
+    "visuals": [
+      {
+        "file": "confusion_matrix.png",
+        "caption": "Held-out classification results",
+        "sideways": false
+      },
+      {
+        "file": "decision_tree.png",
+        "caption": "Final model fitted on all supplied training rows",
+        "sideways": false
+      }
+    ]
+  },
+  {
+    "title": "Learning Log",
+    "slug": "learning-log",
+    "category": "Web applications",
+    "summary": "A Django application for organizing learning through topics and entries.",
+    "problem": "Keeping notes across subjects is easier with a dedicated place to create topics, record entries, and revisit information.",
+    "contribution": "I developed Learning Log through my coursework with AI-assisted troubleshooting, adding topic and entry management, user accounts, and deployment on Render.",
+    "challenge": "The project involved fixing saving and editing errors, login and registration issues, and deployment problems.",
+    "lessons": "A working web application depends on its models, views, templates, forms, and authentication fitting together. Following a user action through those layers helps locate failures.",
+    "results": "The application supports topics and entries, editing, and account access. A Render demo link is available for exploring the deployed project.",
+    "tools": [
+      "Python",
+      "Django",
+      "HTML & CSS",
+      "Render"
+    ],
+    "features": [
+      "Topic and entry organization",
+      "Create and edit workflows",
+      "Registration and login"
+    ],
+    "order": 6,
+    "demo_url": "https://learning-log-project-1-hubh.onrender.com"
+  },
+  {
+    "title": "Courtline",
+    "slug": "courtline",
+    "category": "Web applications",
+    "summary": "A Django website for managing pickleball leagues, schedules, and results.",
+    "problem": "League organizers need one place to coordinate teams and matches while keeping standings consistent with approved scores.",
+    "contribution": "I developed Courtline with AI-assisted implementation and troubleshooting, working on schedules, standings, player registration, join codes, score approval, and the website’s presentation.",
+    "challenge": "The build involved resolving model and database mismatches, template syntax, account flows, and deployment issues while connecting the league features.",
+    "lessons": "Changes to database models, forms, views, and templates need to remain consistent. Working through complete player and administrator flows is essential when testing a league application.",
+    "results": "The project brings match scheduling, standings, and league participation into a Django website with a Render demo.",
+    "tools": [
+      "Python",
+      "Django",
+      "HTML & CSS",
+      "Render"
+    ],
+    "features": [
+      "Match schedules and standings",
+      "Player registration and join codes",
+      "League administration and score approval"
+    ],
+    "order": 7,
+    "demo_url": "https://courtline-m9hw.onrender.com"
+  }
+]
